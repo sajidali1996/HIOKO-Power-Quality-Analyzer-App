@@ -1,0 +1,83 @@
+2026-07-06 14:48:08,004 | ERROR | Connection Failed: timed out
+2026-07-06 14:51:04,640 | ERROR | Connection Failed: timed out
+2026-07-06 14:51:27,105 | INFO | Connected to 192.168.1.253:3390
+2026-07-06 14:55:20,194 | INFO | Logging started at 0.050s intervals
+2026-07-06 14:55:27,914 | INFO | Logging stopped
+2026-07-06 14:56:17,480 | INFO | Logging started at 0.050s intervals
+2026-07-06 14:59:13,957 | INFO | Logging stopped
+2026-07-06 14:59:32,154 | INFO | CSV saved to: C:\Users\Sajid Ali\Downloads\PQA_Logs_HH_MM1459.csv
+2026-07-06 15:02:41,185 | INFO | Logging started at 0.050s intervals
+2026-07-06 15:06:07,875 | INFO | Logging stopped
+2026-07-06 15:06:10,789 | INFO | CSV saved to: C:\Users\Sajid Ali\Downloads\PQA_Logs_HH_MM1506.csv
+2026-07-06 15:08:12,802 | INFO | Logging started at 0.050s intervals
+2026-07-06 15:12:34,210 | INFO | Logging stopped
+2026-07-06 15:12:46,955 | INFO | CSV saved to: C:\Users\Sajid Ali\Downloads\PQA_Logs_HH_MM1512.csv
+2026-07-06 15:15:13,342 | INFO | Logging started at 0.050s intervals
+2026-07-06 15:20:03,033 | INFO | Logging stopped
+2026-07-06 15:20:09,948 | INFO | CSV saved to: C:\Users\Sajid Ali\Downloads\PQA_Logs_HH_MM1520.csv
+2026-07-06 15:36:31,791 | INFO | Logging started at 0.050s intervals
+2026-07-06 15:45:05,013 | INFO | Logging stopped
+2026-07-06 15:45:07,067 | INFO | CSV saved to: C:\Users\Sajid Ali\Downloads\PQA_Logs_HH_MM1545.csv
+2026-07-30 13:16:18,950 | INFO | Connected to 192.168.1.253:3390
+2026-07-30 13:16:38,419 | INFO | Energy accumulation started
+2026-07-30 13:19:16,253 | ERROR | Energy Measurement Error: timed out
+2026-07-30 13:19:31,091 | INFO | Energy CSV saved to: C:\Users\Sajid Ali\Downloads\PQA_Energy_HH_MM1319.csv
+2026-07-30 13:24:58,056 | INFO | Disconnected from instrument
+2026-07-30 13:24:59,397 | INFO | Connected to 192.168.1.253:3390
+2026-07-30 13:25:04,116 | INFO | Energy accumulation data cleared
+2026-07-30 13:25:31,135 | INFO | Energy accumulation started
+2026-07-30 13:31:41,960 | INFO | Energy accumulation stopped
+2026-07-30 13:31:44,469 | INFO | Energy CSV saved to: C:\Users\Sajid Ali\Downloads\PQA_Energy_HH_MM1331.csv
+2026-07-30 13:38:27,347 | INFO | Energy accumulation data cleared
+2026-07-30 13:38:30,606 | INFO | Energy accumulation started
+2026-07-30 13:40:21,340 | ERROR | Energy Measurement Error: timed out
+2026-07-30 13:40:27,943 | INFO | Energy accumulation started
+2026-07-30 13:41:03,733 | INFO | Energy accumulation stopped
+2026-07-30 13:41:05,427 | INFO | Energy accumulation data cleared
+2026-07-30 13:41:45,216 | INFO | Energy accumulation started
+2026-07-30 13:44:30,435 | INFO | Energy accumulation stopped
+2026-07-30 13:44:31,912 | INFO | Energy CSV saved to: C:\Users\Sajid Ali\Downloads\PQA_Energy_HH_MM1344.csv
+2026-07-30 13:50:22,303 | INFO | Energy accumulation data cleared
+2026-07-30 13:52:40,021 | INFO | Energy accumulation started
+2026-07-30 13:53:35,108 | ERROR | Energy Measurement Error: timed out
+2026-07-30 13:53:39,826 | INFO | Disconnected from instrument
+2026-07-30 13:53:40,284 | INFO | Connected to 192.168.1.253:3390
+2026-07-30 13:53:42,124 | INFO | Energy accumulation started
+2026-07-30 13:54:31,920 | ERROR | Energy Measurement Error: timed out
+2026-07-30 13:58:20,322 | INFO | Disconnected from instrument
+2026-07-30 13:58:21,694 | INFO | Connected to 192.168.1.253:3390
+2026-07-30 13:58:26,338 | INFO | Energy accumulation data cleared
+2026-07-30 14:04:22,807 | INFO | Energy accumulation started
+2026-07-30 14:06:18,539 | ERROR | Energy Measurement Error: timed out
+2026-07-30 15:23:48,398 | INFO | Connected to 192.168.1.253:3390
+2026-07-30 15:23:49,923 | INFO | Logging started at 1.000s intervals
+2026-07-30 15:35:04,945 | INFO | Logging stopped
+2026-07-30 15:35:06,374 | INFO | CSV saved to: C:\Users\Sajid Ali\Downloads\PowerAccuracy\PQA_Logs_HH_MM1535.csv
+2026-07-30 15:35:24,335 | INFO | Logging started at 1.000s intervals
+2026-07-30 15:43:52,588 | INFO | Logging stopped
+2026-07-30 15:43:54,375 | INFO | CSV saved to: C:\Users\Sajid Ali\Downloads\PowerAccuracy\PQA_Logs_HH_MM1543.csv
+2026-07-30 15:57:11,201 | INFO | Disconnected from instrument
+2026-07-30 18:02:46,880 | INFO | Connected to 192.168.1.253:3390
+2026-07-30 18:03:18,450 | INFO | Logging started at 1.000s intervals
+2026-07-30 18:10:35,276 | INFO | Logging stopped
+2026-07-30 18:10:36,748 | INFO | CSV saved to: C:\Users\Sajid Ali\Downloads\PowerAccuracy\PQA_Logs_HH_MM1810.csv
+2026-07-31 09:44:14,086 | INFO | Irms3 is already selected
+2026-07-31 09:53:23,706 | INFO | Connected to 192.168.1.253:3390
+2026-07-31 09:53:25,798 | INFO | Logging started at 1.000s intervals
+2026-07-31 09:53:29,639 | INFO | Logging stopped
+2026-07-31 09:53:32,034 | INFO | Selections and in-memory logs cleared
+2026-07-31 09:53:36,229 | INFO | Disconnected from instrument
+2026-07-31 09:54:05,370 | INFO | Connected to 192.168.1.253:3390
+2026-07-31 09:54:06,609 | INFO | Logging started at 1.000s intervals
+2026-07-31 09:54:09,323 | INFO | Logging stopped
+2026-07-31 09:54:15,638 | INFO | Logging started at 1.000s intervals
+2026-07-31 09:54:17,273 | INFO | Logging stopped
+2026-07-31 09:54:18,173 | INFO | CSV saved to: C:\Users\Sajid Ali\Downloads\PQA_Logs_HH_MM0954.csv
+2026-07-31 09:54:25,150 | INFO | Logging started at 1.000s intervals
+2026-07-31 10:04:42,723 | INFO | Logging stopped
+2026-07-31 10:04:44,037 | INFO | CSV saved to: C:\Users\Sajid Ali\Downloads\PQA_Logs_HH_MM1004.csv
+2026-08-03 12:56:15,251 | INFO | Connected to 192.168.1.253:3390
+2026-08-03 12:56:29,505 | INFO | Energy accumulation started (PQA integrator). Existing logs are preserved.
+2026-08-03 12:57:21,094 | INFO | Energy accumulation stopped
+2026-08-03 12:57:22,305 | INFO | Energy CSV saved to: C:\Users\Sajid Ali\Downloads\PQA_Energy_HH_MM1257.csv
+2026-08-03 13:52:36,797 | INFO | Energy accumulation started (PQA integrator). Existing logs are preserved.
